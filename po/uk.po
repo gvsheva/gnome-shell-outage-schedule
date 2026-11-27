@@ -1,0 +1,318 @@
+# Ukrainian translations for outage-schedule package
+# Переклад українською для пакету outage-schedule.
+# Copyright (C) 2026 Gregory Shevchenko
+# This file is distributed under the same license as the outage-schedule package.
+# Gregory Shevchenko, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: outage-schedule\n"
+"Report-Msgid-Bugs-To: https://github.com/gvsheva/gnome-shell-outage-schedule/"
+"issues\n"
+"POT-Creation-Date: 2026-11-27 16:19+0200\n"
+"PO-Revision-Date: 2026-11-27 16:19+0200\n"
+"Last-Translator: Gregory Shevchenko\n"
+"Language-Team: Ukrainian\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: extension.js:63 extension.js:503
+msgid "Outage schedule"
+msgstr "Графік відключень"
+
+#: extension.js:86
+msgid "Refresh now"
+msgstr "Оновити зараз"
+
+#: extension.js:89
+msgid "Settings"
+msgstr "Налаштування"
+
+#: extension.js:310
+msgid "Enter the API client ID and secret in the settings"
+msgstr "Введіть client ID і client secret API в налаштуваннях"
+
+#: extension.js:312
+msgid "Choose your queue in the settings"
+msgstr "Виберіть свою чергу в налаштуваннях"
+
+#: extension.js:314
+#, javascript-format
+msgid "Queue %s is not in the schedule of this region. Queues: %s"
+msgstr "Черги %s немає в графіку цієї області. Черги: %s"
+
+#: extension.js:319
+#, javascript-format
+msgid "The API did not accept the credentials: %s"
+msgstr "API не прийняв облікові дані: %s"
+
+#: extension.js:321
+#, javascript-format
+msgid "Could not load the schedule: %s"
+msgstr "Не вдалося завантажити графік: %s"
+
+#: extension.js:322
+msgid "Loading the schedule…"
+msgstr "Завантаження графіка…"
+
+#: extension.js:336
+#, javascript-format
+msgid "%s · queue %s"
+msgstr "%s · черга %s"
+
+#: extension.js:359
+#, javascript-format
+msgid "On at %s"
+msgstr "Увімкн. о %s"
+
+#: extension.js:359
+#, javascript-format
+msgid "Off till %s+"
+msgstr "Вимкн. до %s+"
+
+#: extension.js:361
+#, javascript-format
+msgid "On in %s"
+msgstr "Увімкн. за %s"
+
+#: extension.js:361
+#, javascript-format
+msgid "Off %s+"
+msgstr "Вимкн. %s+"
+
+#: extension.js:368
+#, javascript-format
+msgid "Off at %s"
+msgstr "Вимкн. о %s"
+
+#: extension.js:370
+#, javascript-format
+msgid "Off in %s"
+msgstr "Вимкн. за %s"
+
+#: extension.js:384
+msgid "The schedule for today is not published yet"
+msgstr "Графік на сьогодні ще не опубліковано"
+
+#: extension.js:388
+#, javascript-format
+msgid "Power is off until %s (%s left)"
+msgstr "Світла немає до %s (лишилося %s)"
+
+#: extension.js:389
+#, javascript-format
+msgid "Power is off at least until %s (%s left); the next day is not published yet"
+msgstr "Світла немає щонайменше до %s (лишилося %s); графік на наступний день ще не опубліковано"
+
+#: extension.js:393
+#, javascript-format
+msgid "Next outage %s–%s, in %s"
+msgstr "Наступне відключення %s–%s, через %s"
+
+#: extension.js:397
+msgid "No outages until the end of today"
+msgstr "Відключень немає до кінця дня"
+
+#: extension.js:398
+msgid "No outages until the end of tomorrow"
+msgstr "Відключень немає до кінця завтрашнього дня"
+
+#: extension.js:410
+#, javascript-format
+msgid "Today, %s"
+msgstr "Сьогодні, %s"
+
+#: extension.js:412
+#, javascript-format
+msgid "Tomorrow, %s"
+msgstr "Завтра, %s"
+
+#: extension.js:419
+msgid "not published yet"
+msgstr "ще не опубліковано"
+
+#: extension.js:421 extension.js:492
+msgid "no outages"
+msgstr "без відключень"
+
+#: extension.js:444
+msgid "Updating…"
+msgstr "Оновлення…"
+
+#: extension.js:446
+#, javascript-format
+msgid "Update failed: %s. Shown: the schedule as of %s"
+msgstr "Не вдалося оновити: %s. Показано графік станом на %s"
+
+#: extension.js:448
+#, javascript-format
+msgid "Updated at %s"
+msgstr "Оновлено о %s"
+
+#: extension.js:469
+#, javascript-format
+msgid "Power outage at %s"
+msgstr "Відключення о %s"
+
+#: extension.js:470
+#, javascript-format
+msgid "Queue %s: %s–%s, in %s"
+msgstr "Черга %s: %s–%s, через %s"
+
+#: extension.js:478
+msgid "Power should be back"
+msgstr "Світло мало з'явитися"
+
+#: extension.js:479
+#, javascript-format
+msgid "Queue %s: the outage until %s is over"
+msgstr "Черга %s: відключення до %s закінчилося"
+
+#: extension.js:493 prefs.js:156
+msgid "today"
+msgstr "сьогодні"
+
+#: extension.js:493 prefs.js:157
+msgid "tomorrow"
+msgstr "завтра"
+
+#: extension.js:495
+#, javascript-format
+msgid "Schedule for %s published"
+msgstr "Опубліковано графік на %s"
+
+#: extension.js:496
+#, javascript-format
+msgid "Schedule for %s changed"
+msgstr "Змінився графік на %s"
+
+#: extension.js:497
+#, javascript-format
+msgid "Queue %s, %s: %s"
+msgstr "Черга %s, %s: %s"
+
+#: prefs.js:30
+msgid "General"
+msgstr "Загальні"
+
+#: prefs.js:35
+msgid "Panel and notifications"
+msgstr "Панель і сповіщення"
+
+#: prefs.js:48
+msgid "Schedule"
+msgstr "Графік"
+
+#: prefs.js:51
+msgid "Region"
+msgstr "Область"
+
+#: prefs.js:69
+msgid "Queue"
+msgstr "Черга"
+
+#: prefs.js:70
+msgid "Your subqueue, as on the website of your distribution company"
+msgstr "Ваша підчерга, як на сайті вашого обленерго"
+
+#: prefs.js:84
+msgid "Update every, minutes"
+msgstr "Оновлювати кожні, хвилин"
+
+#: prefs.js:110
+msgid "API access"
+msgstr "Доступ до API"
+
+#: prefs.js:111
+msgid "Client credentials of the kolybude.com partner API. They are kept in the login keyring."
+msgstr "Облікові дані клієнта партнерського API kolybude.com. Зберігаються у сховищі паролів (keyring)."
+
+#: prefs.js:113
+msgid "Client ID"
+msgstr "Client ID"
+
+#: prefs.js:114
+msgid "Client secret"
+msgstr "Client secret"
+
+#: prefs.js:122
+#, javascript-format
+msgid "Could not save to the keyring: %s"
+msgstr "Не вдалося зберегти у сховище паролів: %s"
+
+#: prefs.js:131
+#, javascript-format
+msgid "Could not read the keyring: %s"
+msgstr "Не вдалося прочитати сховище паролів: %s"
+
+#: prefs.js:134
+msgid "Connection"
+msgstr "З'єднання"
+
+#: prefs.js:135
+msgid "Check"
+msgstr "Перевірити"
+
+#: prefs.js:146
+msgid "Checking…"
+msgstr "Перевірка…"
+
+#: prefs.js:159
+#, javascript-format
+msgid "OK: %d queue, schedule published for: %s"
+msgid_plural "OK: %d queues, schedule published for: %s"
+msgstr[0] "Гаразд: %d черга, графік опубліковано на: %s"
+msgstr[1] "Гаразд: %d черги, графік опубліковано на: %s"
+msgstr[2] "Гаразд: %d черг, графік опубліковано на: %s"
+
+#: prefs.js:161
+msgid "nothing yet"
+msgstr "поки ні на що"
+
+#: prefs.js:166
+msgid "Enter the client ID and the client secret"
+msgstr "Введіть client ID і client secret"
+
+#: prefs.js:172
+msgid "Panel"
+msgstr "Панель"
+
+#: prefs.js:174
+msgid "Text next to the icon"
+msgstr "Текст біля значка"
+
+#: prefs.js:175
+msgid "Time of the next change"
+msgstr "Час наступної зміни"
+
+#: prefs.js:175
+msgid "Time left until it"
+msgstr "Скільки лишилося до неї"
+
+#: prefs.js:175
+msgid "Nothing"
+msgstr "Нічого"
+
+#: prefs.js:188
+msgid "Notifications"
+msgstr "Сповіщення"
+
+#: prefs.js:190
+msgid "Before an outage, minutes"
+msgstr "До відключення, хвилин"
+
+#: prefs.js:191
+msgid "0 turns the notification off"
+msgstr "0 вимикає сповіщення"
+
+#: prefs.js:196
+msgid "When an outage is over"
+msgstr "Коли відключення закінчилося"
+
+#: prefs.js:199
+msgid "When the schedule is published or changed"
+msgstr "Коли графік опубліковано або змінено"

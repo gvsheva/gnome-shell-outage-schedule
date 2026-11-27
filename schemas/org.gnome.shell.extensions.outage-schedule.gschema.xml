@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.outage-schedule" path="/org/gnome/shell/extensions/outage-schedule/">
+    <key name="region" type="s">
+      <default>'khmelnytskyi'</default>
+      <summary>Region code of the partner API, optionally with ":operator"</summary>
+    </key>
+    <key name="queue" type="s">
+      <default>''</default>
+      <summary>Queue (subqueue) to follow, e.g. "3.1"; empty means not chosen yet</summary>
+    </key>
+    <key name="refresh-interval-minutes" type="i">
+      <range min="5" max="120"/>
+      <default>10</default>
+      <summary>How often the schedule is fetched, minutes</summary>
+    </key>
+    <key name="panel-label" type="s">
+      <choices>
+        <choice value="time"/>
+        <choice value="remaining"/>
+        <choice value="none"/>
+      </choices>
+      <default>'time'</default>
+      <summary>Text next to the panel icon: time of the next change, time left until it, or nothing</summary>
+    </key>
+    <key name="warn-before-minutes" type="i">
+      <range min="0" max="240"/>
+      <default>15</default>
+      <summary>Notify this many minutes before an outage starts; 0 disables the notification</summary>
+    </key>
+    <key name="notify-power-back" type="b">
+      <default>false</default>
+      <summary>Notify when an outage is over</summary>
+    </key>
+    <key name="notify-changes" type="b">
+      <default>true</default>
+      <summary>Notify when the schedule of the queue is published or changed</summary>
+    </key>
+    <key name="credentials-revision" type="i">
+      <default>0</default>
+      <summary>Bumped by the preferences when the credentials in the keyring change</summary>
+    </key>
+    <key name="api-base-url" type="s">
+      <default>'https://kolybude.com/api/partners'</default>
+      <summary>Base URL of the partner API (for tests)</summary>
+    </key>
+  </schema>
+</schemalist>

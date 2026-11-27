@@ -1,0 +1,12 @@
+{
+  "uuid": "outage-schedule@gvsheva",
+  "name": "Power Outage Schedule",
+  "description": "Hourly power outage schedule (графік погодинних відключень) of your queue in the panel, from the kolybude.com partner API: whether the power is on, when the next outage starts or ends, today's and tomorrow's outages, notifications before an outage and when the schedule changes.",
+  "shell-version": [
+    "48",
+    "49",
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.outage-schedule",
+  "gettext-domain": "outage-schedule"
+}

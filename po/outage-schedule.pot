@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the outage-schedule package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: outage-schedule\n"
+"Report-Msgid-Bugs-To: https://github.com/gvsheva/gnome-shell-outage-schedule/"
+"issues\n"
+"POT-Creation-Date: 2026-11-27 16:19+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: extension.js:63 extension.js:503
+msgid "Outage schedule"
+msgstr ""
+
+#: extension.js:86
+msgid "Refresh now"
+msgstr ""
+
+#: extension.js:89
+msgid "Settings"
+msgstr ""
+
+#: extension.js:310
+msgid "Enter the API client ID and secret in the settings"
+msgstr ""
+
+#: extension.js:312
+msgid "Choose your queue in the settings"
+msgstr ""
+
+#: extension.js:314
+#, javascript-format
+msgid "Queue %s is not in the schedule of this region. Queues: %s"
+msgstr ""
+
+#: extension.js:319
+#, javascript-format
+msgid "The API did not accept the credentials: %s"
+msgstr ""
+
+#: extension.js:321
+#, javascript-format
+msgid "Could not load the schedule: %s"
+msgstr ""
+
+#: extension.js:322
+msgid "Loading the schedule…"
+msgstr ""
+
+#: extension.js:336
+#, javascript-format
+msgid "%s · queue %s"
+msgstr ""
+
+#: extension.js:359
+#, javascript-format
+msgid "On at %s"
+msgstr ""
+
+#: extension.js:359
+#, javascript-format
+msgid "Off till %s+"
+msgstr ""
+
+#: extension.js:361
+#, javascript-format
+msgid "On in %s"
+msgstr ""
+
+#: extension.js:361
+#, javascript-format
+msgid "Off %s+"
+msgstr ""
+
+#: extension.js:368
+#, javascript-format
+msgid "Off at %s"
+msgstr ""
+
+#: extension.js:370
+#, javascript-format
+msgid "Off in %s"
+msgstr ""
+
+#: extension.js:384
+msgid "The schedule for today is not published yet"
+msgstr ""
+
+#: extension.js:388
+#, javascript-format
+msgid "Power is off until %s (%s left)"
+msgstr ""
+
+#: extension.js:389
+#, javascript-format
+msgid ""
+"Power is off at least until %s (%s left); the next day is not published yet"
+msgstr ""
+
+#: extension.js:393
+#, javascript-format
+msgid "Next outage %s–%s, in %s"
+msgstr ""
+
+#: extension.js:397
+msgid "No outages until the end of today"
+msgstr ""
+
+#: extension.js:398
+msgid "No outages until the end of tomorrow"
+msgstr ""
+
+#: extension.js:410
+#, javascript-format
+msgid "Today, %s"
+msgstr ""
+
+#: extension.js:412
+#, javascript-format
+msgid "Tomorrow, %s"
+msgstr ""
+
+#: extension.js:419
+msgid "not published yet"
+msgstr ""
+
+#: extension.js:421 extension.js:492
+msgid "no outages"
+msgstr ""
+
+#: extension.js:444
+msgid "Updating…"
+msgstr ""
+
+#: extension.js:446
+#, javascript-format
+msgid "Update failed: %s. Shown: the schedule as of %s"
+msgstr ""
+
+#: extension.js:448
+#, javascript-format
+msgid "Updated at %s"
+msgstr ""
+
+#: extension.js:469
+#, javascript-format
+msgid "Power outage at %s"
+msgstr ""
+
+#: extension.js:470
+#, javascript-format
+msgid "Queue %s: %s–%s, in %s"
+msgstr ""
+
+#: extension.js:478
+msgid "Power should be back"
+msgstr ""
+
+#: extension.js:479
+#, javascript-format
+msgid "Queue %s: the outage until %s is over"
+msgstr ""
+
+#: extension.js:493 prefs.js:156
+msgid "today"
+msgstr ""
+
+#: extension.js:493 prefs.js:157
+msgid "tomorrow"
+msgstr ""
+
+#: extension.js:495
+#, javascript-format
+msgid "Schedule for %s published"
+msgstr ""
+
+#: extension.js:496
+#, javascript-format
+msgid "Schedule for %s changed"
+msgstr ""
+
+#: extension.js:497
+#, javascript-format
+msgid "Queue %s, %s: %s"
+msgstr ""
+
+#: prefs.js:30
+msgid "General"
+msgstr ""
+
+#: prefs.js:35
+msgid "Panel and notifications"
+msgstr ""
+
+#: prefs.js:48
+msgid "Schedule"
+msgstr ""
+
+#: prefs.js:51
+msgid "Region"
+msgstr ""
+
+#: prefs.js:69
+msgid "Queue"
+msgstr ""
+
+#: prefs.js:70
+msgid "Your subqueue, as on the website of your distribution company"
+msgstr ""
+
+#: prefs.js:84
+msgid "Update every, minutes"
+msgstr ""
+
+#: prefs.js:110
+msgid "API access"
+msgstr ""
+
+#: prefs.js:111
+msgid ""
+"Client credentials of the kolybude.com partner API. They are kept in the "
+"login keyring."
+msgstr ""
+
+#: prefs.js:113
+msgid "Client ID"
+msgstr ""
+
+#: prefs.js:114
+msgid "Client secret"
+msgstr ""
+
+#: prefs.js:122
+#, javascript-format
+msgid "Could not save to the keyring: %s"
+msgstr ""
+
+#: prefs.js:131
+#, javascript-format
+msgid "Could not read the keyring: %s"
+msgstr ""
+
+#: prefs.js:134
+msgid "Connection"
+msgstr ""
+
+#: prefs.js:135
+msgid "Check"
+msgstr ""
+
+#: prefs.js:146
+msgid "Checking…"
+msgstr ""
+
+#: prefs.js:159
+#, javascript-format
+msgid "OK: %d queue, schedule published for: %s"
+msgid_plural "OK: %d queues, schedule published for: %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: prefs.js:161
+msgid "nothing yet"
+msgstr ""
+
+#: prefs.js:166
+msgid "Enter the client ID and the client secret"
+msgstr ""
+
+#: prefs.js:172
+msgid "Panel"
+msgstr ""
+
+#: prefs.js:174
+msgid "Text next to the icon"
+msgstr ""
+
+#: prefs.js:175
+msgid "Time of the next change"
+msgstr ""
+
+#: prefs.js:175
+msgid "Time left until it"
+msgstr ""
+
+#: prefs.js:175
+msgid "Nothing"
+msgstr ""
+
+#: prefs.js:188
+msgid "Notifications"
+msgstr ""
+
+#: prefs.js:190
+msgid "Before an outage, minutes"
+msgstr ""
+
+#: prefs.js:191
+msgid "0 turns the notification off"
+msgstr ""
+
+#: prefs.js:196
+msgid "When an outage is over"
+msgstr ""
+
+#: prefs.js:199
+msgid "When the schedule is published or changed"
+msgstr ""

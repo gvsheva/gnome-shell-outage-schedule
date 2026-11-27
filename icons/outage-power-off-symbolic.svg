@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <clipPath id="gap"><path d="M1.7 0H16V14.3zM0 1.7 14.3 16H0z"/></clipPath>
+  <path fill="#222" clip-path="url(#gap)" d="M9.5 0 2.5 9h4.5l-1 7 7-9H8.5z"/>
+  <path fill="#222" d="M1 2.2 2.2 1 15 13.8 13.8 15z"/>
+</svg>

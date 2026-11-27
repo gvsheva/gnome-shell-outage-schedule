@@ -1,0 +1,15 @@
+.outage-off { color: #ed333b; }
+.outage-soon { color: #f5c211; }
+/* The theme gives a panel icon 10px on each side (padding 6px + margin
+   4px). With a label next to it the icon keeps its left side, the gap to
+   the label is smaller and the label gets the same 10px on its right. */
+#panel .panel-button .outage-labelled .system-status-icon { margin-right: 0; padding-right: 0; }
+#panel .panel-button .outage-labelled .outage-label { padding: 0 10px 0 5px; }
+.outage-title { font-weight: bold; }
+.outage-status { max-width: 22em; }
+.outage-day { font-weight: bold; padding-top: 4px; }
+.outage-interval, .outage-past, .outage-current, .outage-none { padding-left: 16px; font-feature-settings: "tnum"; }
+.outage-past { color: rgba(255, 255, 255, 0.45); }
+.outage-current { color: #ed333b; font-weight: bold; }
+.outage-none { font-style: italic; }
+.outage-updated { font-size: 90%; max-width: 22em; }
